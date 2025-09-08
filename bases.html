@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>les bases du javaScript</title>
+    <!-- dire qu'il doit etre lu en dernier -->
+    <!-- <script defer src="./script.js"></script> -->
+</head>
+<body>
+    
+    <!-- le click -->
+     <div class="click-event box">
+        <h4>Quelle est la capitale de la Suisse ?</h4>
+        <!-- les différentes reponses -->
+        <button id="btn-1">Berne</button>
+        <button id="btn-2">Zurich</button>
+        <!-- la bonne reponse -->
+         <p>La bonne réponse est Berne</p>
+     </div>
+
+     <div class="mousemouve"></div>
+
+     <!-- le keypress -->
+      <div class="keypress box">
+        <h2>vous appuyez sur la touche : <span id="key"></span></h2>
+      </div>
+
+      <!-- le scroll -->
+       <nav>
+        <ul>
+            <li>Accueil</li>
+            <li>Services</li>
+            <li>Contacts</li>
+        </ul>
+       </nav>
+
+       <!-- évènements sur les formulaires -->
+       <form action="" class="box">
+        <input type="text" placeholder="Entrez votre Nom">
+
+        <select name="language" id="">
+            <option value="javaScript">javaScript</option>
+            <option value="PHP">PHP</option>
+            <option value="Python">Python</option>
+        </select>
+
+        <input type="checkbox" id="CGV">
+        <label for="CGV">Acceptez les CGV</label>
+
+        <input type="submit" value="Valider">
+        <div></div>
+       </form>
+
+    <script src="./script.js"></script>
+    <script src="./le dom.js"></script>
+
+    <!-- initialiser mon projet avec "git init" -->
+    <!-- visualiser mon projet avec "git status" -->
+    <!-- voir les branches de mon projet avec "git branch" -->
+    <!-- tracker un fichier avec "git add <fichier>" -->
+    <!-- tracker tous mes fichiers avec "git add ." -->
+
+</body>
+</html>
